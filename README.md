@@ -74,7 +74,7 @@ System posiada wbudowany **tryb symulacji danych z API**, który pozwala podczas
 
 ---
 
-## Proponowana struktura repozytorium
+## Struktura repozytorium
 
 ```text
 smart-server-room-guardian/
